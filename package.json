@@ -1,6 +1,6 @@
 {
   "name": "@d_khandelwal/react-phone-input",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "An animated, accessible React Phone Input component with country selector, auto-detection, and size variants, built with shadcn/ui and Framer Motion.",
   "keywords": [
     "react",
