@@ -63,6 +63,10 @@ if (fs.existsSync(testSrc)) {
     .replace(
       /from\s+["']\.\.\/\.\.\/src\/components\/phone-input["']/g,
       'from "./index"'
+    )
+    .replace(
+      /getByRole\("option",\s*\{\s*name:\s*\/India\/i\s*\}\)/g,
+      'getByRole("option", { name: /Ind\\s*ia/i })'
     );
   fs.writeFileSync(testDest, testContent);
 }

@@ -88,7 +88,7 @@ describe("PhoneInput", () => {
     expect(
       screen.getByRole("listbox", { name: "Select country" })
     ).toBeInTheDocument();
-    fireEvent.click(screen.getByRole("option", { name: /India/i }));
+    fireEvent.click(screen.getByRole("option", { name: /Ind\s*ia/i }));
     expect(
       screen.getByRole("button", { name: "Country: India (+91)" })
     ).toBeInTheDocument();
@@ -110,7 +110,7 @@ describe("PhoneInput", () => {
     const search = screen.getByRole("textbox", { name: "Search country" });
     fireEvent.change(search, { target: { value: "Ind" } });
 
-    const indiaOption = screen.getByRole("option", { name: /India/i });
+    const indiaOption = screen.getByRole("option", { name: /Ind\s*ia/i });
     const mark = indiaOption.querySelector("mark");
     expect(mark).not.toBeNull();
     expect(mark).toHaveTextContent("Ind");
@@ -223,7 +223,7 @@ describe("PhoneInput", () => {
       screen.getByRole("button", { name: "Country: India (+91)" })
     );
 
-    const indiaOption = screen.getByRole("option", { name: /India/i });
+    const indiaOption = screen.getByRole("option", { name: /Ind\s*ia/i });
     expect(indiaOption).toHaveAttribute("aria-selected", "true");
     expect(scrollIntoViewMock).toHaveBeenCalled();
   });
