@@ -1,17 +1,17 @@
-# @dkhandelwal2/react-phone-input
+# @d_khandelwal/react-phone-input
 
 An animated, accessible React Phone Input component with country selector bottom sheet, automatic dial-code detection, national formatting, and `sm` / `md` / `lg` size variants — built with `shadcn/ui` and `framer-motion`.
 
 ## Installation
 
 ```bash
-npm install @dkhandelwal2/react-phone-input framer-motion lucide-react
+npm install @d_khandelwal/react-phone-input framer-motion lucide-react
 ```
 
 ## Usage
 
 ```tsx
-import { PhoneInput, type PhoneInputChangeResult } from "@dkhandelwal2/react-phone-input";
+import { PhoneInput, type PhoneInputChangeResult } from "@d_khandelwal/react-phone-input";
 
 export function Example() {
   const handleChange = (result: PhoneInputChangeResult) => {
@@ -28,7 +28,7 @@ export function Example() {
 }
 ```
 
-> **Note:** This component uses Tailwind CSS utility classes. Make sure your Tailwind `content` / `@source` configuration scans `node_modules/@dkhandelwal2/react-phone-input/dist`.
+> **Note:** This component uses Tailwind CSS utility classes. Make sure your Tailwind `content` / `@source` configuration scans `node_modules/@d_khandelwal/react-phone-input/dist`.
 
 ## Props
 
