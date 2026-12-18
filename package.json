@@ -39,6 +39,8 @@
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react,react-dom,framer-motion,lucide-react",
     "dev": "tsup src/index.ts --format cjs,esm --dts --watch --external react,react-dom,framer-motion,lucide-react",
+    "sync": "node scripts/sync-from-intense-ui.mjs",
+    "prepublishOnly": "npm run sync && npm test && npm run typecheck && npm run build",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
