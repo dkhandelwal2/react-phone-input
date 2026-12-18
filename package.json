@@ -1,0 +1,70 @@
+{
+  "name": "@dkhandelwal2/react-phone-input",
+  "version": "0.1.0",
+  "description": "An animated, accessible React Phone Input component with country selector, auto-detection, and size variants, built with shadcn/ui and Framer Motion.",
+  "keywords": [
+    "react",
+    "phone-input",
+    "shadcn",
+    "shadcn-ui",
+    "framer-motion",
+    "tailwindcss",
+    "country-picker",
+    "ui"
+  ],
+  "license": "MIT",
+  "author": "Deepak Khandelwal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dkhandelwal2/react-phone-input.git"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react,react-dom,framer-motion,lucide-react",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch --external react,react-dom,framer-motion,lucide-react",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.5.0"
+  },
+  "peerDependencies": {
+    "framer-motion": "^11.0.0 || ^12.0.0",
+    "lucide-react": "^0.300.0 || ^0.400.0 || ^0.500.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "framer-motion": "^12.0.0",
+    "jsdom": "^26.0.0",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
