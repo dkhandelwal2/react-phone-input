@@ -2,6 +2,18 @@
 
 An animated, accessible React Phone Input component with a searchable country selector bottom sheet, automatic dial-code detection, national digit formatting, and mobile-first auto-dismissal on validation.
 
+## 🖼️ Screenshots
+
+### Input States & Sizes (Light & Dark Mode)
+
+![React Phone Input states and sizes in light and dark mode](./assets/preview.png)
+
+### Searchable Country Selector
+
+| Light Mode | Dark Mode (Live Search) |
+| :---: | :---: |
+| ![Country selector bottom sheet in light mode](./assets/country-picker-light.png) | ![Country selector bottom sheet in dark mode with search highlighting](./assets/country-picker-dark.png) |
+
 ## 📥 Installation
 
 Install the package and its peer dependencies via npm:
